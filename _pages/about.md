@@ -37,7 +37,7 @@ redirect_from:
   <div class="rd-stat"><b>1,000+</b><span>Citations</span></div>
   <div class="rd-stat"><b>Nature Methods</b><span>HiCFoundation · 2026</span></div>
   <div class="rd-stat"><b>ICLR 2026</b><span>PoseX · co-first author</span></div>
-  <div class="rd-stat"><b>KDD 2025</b><span>LLM Clinical Trials</span></div>
+  <div class="rd-stat"><b>Communications Biology</b><span>Distance-AF · first author</span></div>
 </div>
 
 <h2>About</h2>
@@ -47,6 +47,13 @@ redirect_from:
 
 <h2>Featured Work</h2>
 <div class="rd-grid">
+  <a class="rd-card rd-c-teal" href="https://doi.org/10.1038/s41592-026-03097-8">
+    <div class="rd-cover"><span>HiCFoundation</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">Nature Methods 2026 · co-first author</span>
+      <div class="rd-card-desc">A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species.</div>
+    </div>
+  </a>
   <a class="rd-card rd-c-steel" href="https://arxiv.org/abs/2505.01700">
     <div class="rd-cover"><span>PoseX</span></div>
     <div class="rd-card-body">
@@ -68,21 +75,7 @@ redirect_from:
       <div class="rd-card-desc">A survey of foundation models in biomedicine.</div>
     </div>
   </a>
-  <a class="rd-card rd-c-teal" href="/publications/">
-    <div class="rd-cover"><span>Flow-All</span></div>
-    <div class="rd-card-body">
-      <span class="rd-badge">2025 · first author</span>
-      <div class="rd-card-desc">A generalized flow-matching model for 3D structure modeling on low-resolution cryo-EM maps.</div>
-    </div>
-  </a>
   <a class="rd-card rd-c-pine" href="/publications/">
-    <div class="rd-cover"><span>DAQ-ATOM</span></div>
-    <div class="rd-card-body">
-      <span class="rd-badge">2024 · first author</span>
-      <div class="rd-card-desc">DAQ-ATOM score for protein model evaluation from high-resolution cryo-EM maps.</div>
-    </div>
-  </a>
-  <a class="rd-card rd-c-mist" href="/publications/">
     <div class="rd-cover"><span>Distance-AF</span></div>
     <div class="rd-card-body">
       <span class="rd-badge">Communications Biology · first author</span>
