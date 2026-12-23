@@ -47,46 +47,46 @@ redirect_from:
 
 <h2>Featured Work</h2>
 <div class="rd-grid">
-  <a class="rd-card rd-c-teal" href="https://doi.org/10.1038/s41592-026-03097-8">
-    <div class="rd-cover"><span>HiCFoundation</span></div>
-    <div class="rd-card-body">
-      <span class="rd-badge">Nature Methods 2026</span>
-      <div class="rd-card-desc">A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species.</div>
-    </div>
-  </a>
   <a class="rd-card rd-c-steel" href="https://arxiv.org/abs/2505.01700">
     <div class="rd-cover"><span>PoseX</span></div>
     <div class="rd-card-body">
-      <span class="rd-badge">ICLR 2026</span>
+      <span class="rd-badge">ICLR 2026 · co-first author</span>
       <div class="rd-card-desc">AI defeats physics approaches on protein-ligand cross docking.</div>
     </div>
   </a>
   <a class="rd-card rd-c-indigo" href="/publications/">
     <div class="rd-cover"><span>LLMAD-mini</span></div>
     <div class="rd-card-body">
-      <span class="rd-badge">LLM Reasoning · 2025</span>
+      <span class="rd-badge">LLM Reasoning · 2025 · first author</span>
       <div class="rd-card-desc">Efficiently distilling Chain-of-Thought for interpretable log anomaly reasoning and detection.</div>
     </div>
   </a>
   <a class="rd-card rd-c-cyan" href="https://arxiv.org/abs/2503.02104">
     <div class="rd-cover"><span>Biomedical Foundation Model: A Survey</span></div>
     <div class="rd-card-body">
-      <span class="rd-badge">Survey · 2025</span>
+      <span class="rd-badge">Survey · 2025 · co-first author</span>
       <div class="rd-card-desc">A survey of foundation models in biomedicine.</div>
     </div>
   </a>
-  <a class="rd-card rd-c-pine" href="https://www.biorxiv.org/content/10.1101/2025.01.10.632460v1">
-    <div class="rd-cover"><span>CryoNeRF</span></div>
+  <a class="rd-card rd-c-teal" href="/publications/">
+    <div class="rd-cover"><span>Flow-All</span></div>
     <div class="rd-card-body">
-      <span class="rd-badge">bioRxiv 2025</span>
-      <div class="rd-card-desc">Reconstruction of homogeneous and heterogeneous cryo-EM structures using neural radiance fields.</div>
+      <span class="rd-badge">2025 · first author</span>
+      <div class="rd-card-desc">A generalized flow-matching model for 3D structure modeling on low-resolution cryo-EM maps.</div>
     </div>
   </a>
-  <a class="rd-card rd-c-mist" href="https://arxiv.org/abs/2410.12476">
-    <div class="rd-cover"><span>Clinical Trial LLM</span></div>
+  <a class="rd-card rd-c-pine" href="/publications/">
+    <div class="rd-cover"><span>DAQ-ATOM</span></div>
     <div class="rd-card-body">
-      <span class="rd-badge">KDD 2025</span>
-      <div class="rd-card-desc">Retrieval-reasoning large language model-based synthetic clinical trial generation.</div>
+      <span class="rd-badge">2024 · first author</span>
+      <div class="rd-card-desc">DAQ-ATOM score for protein model evaluation from high-resolution cryo-EM maps.</div>
+    </div>
+  </a>
+  <a class="rd-card rd-c-mist" href="/publications/">
+    <div class="rd-cover"><span>Distance-AF</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">Communications Biology · first author</span>
+      <div class="rd-card-desc">Predicting protein structure accuracy with distance-aware deep learning.</div>
     </div>
   </a>
 </div>
