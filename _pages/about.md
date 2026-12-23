@@ -1,28 +1,108 @@
 ---
 permalink: /
-title: "About me"
-author_profile: true
-redirect_from: 
+title: "Yuanyuan Zhang"
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a fifth-year PhD student from the Department of Computer Science of [Purdue University](https://www.purdue.edu/) under the supervision of Prof. [Daisuke Kihara](https://kiharalab.org/). My research area is computational biology, mainly focus on protein structure prediction, structure modeling and evaluation in Cryo-EM. 
+<div class="rd-home">
 
-In summer 2024, I was a research intern at the University of Washington, where I worked on projects in generative and self-supervised learning. I was involved in developing HiCFoundation, a foundational masked autoencoder model for analyzing Hi-C genomic data, and CryoNeRF, a novel method that leverages Neural Radiance Fields (NeRF) for enhanced Cryo-EM 3D reconstruction. I continued my research in Summer 2025 at Samsung SDS America, working on the post-training phase of Large Language Models (LLMs) and leveraging Chain-of-Thought (CoT) reasoning to improve the performance of distilled LLMs.
+<div class="rd-hero">
+  <div class="rd-hero-top">
+    <img class="rd-avatar" src="/images/profile_yuanyuan.png" alt="Yuanyuan Zhang">
+    <div>
+      <h1>Yuanyuan Zhang</h1>
+      <div class="rd-role">Machine Learning Engineer @ Google · San Francisco Bay Area</div>
+      <div class="rd-sub">Ph.D. in Computer Science, Purdue University</div>
+    </div>
+  </div>
+  <div class="rd-tags">
+    <span class="rd-tag">Large Language Models</span>
+    <span class="rd-tag">Foundation Models</span>
+    <span class="rd-tag">Generative AI</span>
+    <span class="rd-tag">AI Reasoning</span>
+    <span class="rd-tag">AI for Science</span>
+  </div>
+  <div class="rd-actions">
+    <a class="rd-btn rd-btn-primary" href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=ihmVN2EAAAAJ">Google Scholar</a>
+    <a class="rd-btn" href="https://github.com/Zhang038">GitHub</a>
+    <a class="rd-btn" href="/assets/Yuanyuan_CV_2026-0127.pdf">CV</a>
+    <a class="rd-btn" href="mailto:yuanyzhang@google.com">yuanyzhang@google.com</a>
+  </div>
+</div>
 
-Before join Purdue, I graduated with a master's degree in computer science from [University of Chinese Academy of Sciences](https://english.ucas.ac.cn/), Beijing, China in 2021. During my master, I mainly worked on natural language processing about multi-modal sentiment analysis in Key Lab of Web Data Science and Technology from [Institute of Computing Technology,Chinese Academy of Sciences](http://english.ict.cas.cn/). Prior to that, I obtained my bachelor's degree in computer sciecne from [Sichuan University](https://en.scu.edu.cn/) in 2018. During the summer of 2017, I worked with Dr. Xiwei Liu and Prof.[Fei-Yue Wang](http://people.ucas.ac.cn/~wangfeiyue?language=en) from [State Key Laboratory of Management and Control for Complex Systems](http://www.compsys.ia.ac.cn/EN/index.html) of [Chinese Academy of Sciences](https://english.cas.cn/), doing research about intelligent education.
+<div class="rd-stats">
+  <div class="rd-stat"><b>1,000+</b><span>Citations</span></div>
+  <div class="rd-stat"><b>Nature Methods</b><span>HiCFoundation · 2026</span></div>
+  <div class="rd-stat"><b>ICLR 2026</b><span>PoseX · co-first author</span></div>
+  <div class="rd-stat"><b>Communications Biology</b><span>Distance-AF · first author</span></div>
+</div>
 
-You can find my CV [here](../assets/Yuanyuan_CV_2026-0127.pdf)
+<h2>About</h2>
+<div class="rd-about">
+<p>I am a Machine Learning Engineer at Google, based in the San Francisco Bay Area. My research focuses on Large Language Models, Foundation Models, Generative AI, AI Reasoning, and AI for Science. I received my PhD in Computer Science from Purdue University in May 2026, advised by Prof. Daisuke Kihara. In Summer 2025, I interned at Samsung SDS America, working on LLM post-training and Chain-of-Thought distillation. In Summer 2024, I interned at the University of Washington, contributing to HiCFoundation (Nature Methods, 2026) and CryoNeRF. Before Purdue, I received my master's degree in Computer Science from the University of Chinese Academy of Sciences in 2021 and my bachelor's degree in Computer Science from Sichuan University in 2018.</p>
+</div>
 
-News
-======
- - Jan 2026: My first author paper [PoseX](https://arxiv.org/pdf/2505.01700) is accepted by ICLR 2026.
- - Dec 2025: My first author paper [HiCFoundation](https://www.biorxiv.org/content/10.1101/2024.12.16.628821v1.full) is accepted by Nature Methods in principle.
- - May 2025: My first author paper [PoseX](https://arxiv.org/pdf/2505.01700) posted on Arxiv.
- - March 2025: My first author survey paper [Biomedical Foundation Model: A Survey](https://arxiv.org/pdf/2503.02104) posted on Arxiv.
- - January 2025: New work [CryoNeRF](https://www.biorxiv.org/content/10.1101/2025.01.10.632460v1.full.pdf) posted on BioRxiv.
- - December 2024: New work [HiCFoundation](https://www.biorxiv.org/content/10.1101/2024.12.16.628821v1.full) posted on BioRxiv.
- - October 2024: New work [Retrieval-Reasoning Large Language Model-based Synthetic Clinical Trial Generation](https://arxiv.org/pdf/2410.12476?) posted on Arxiv.
- - March 2024: D.E. Shaw DESRES Doctoral Fellowship.
- - December 2023: New work [Distance-AF](https://www.biorxiv.org/content/10.1101/2023.12.01.569498v1) posted on BioRxiv.
+<h2>Featured Work</h2>
+<div class="rd-grid">
+  <a class="rd-card rd-c-teal" href="https://doi.org/10.1038/s41592-026-03097-8">
+    <div class="rd-cover"><span>HiCFoundation</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">Nature Methods 2026 · co-first author</span>
+      <div class="rd-card-desc">A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species.</div>
+    </div>
+  </a>
+  <a class="rd-card rd-c-steel" href="https://arxiv.org/abs/2505.01700">
+    <div class="rd-cover"><span>PoseX</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">ICLR 2026 · co-first author</span>
+      <div class="rd-card-desc">AI defeats physics approaches on protein-ligand cross docking.</div>
+    </div>
+  </a>
+  <a class="rd-card rd-c-indigo" href="/publications/">
+    <div class="rd-cover"><span>LLMAD-mini</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">LLM Reasoning · 2025 · first author</span>
+      <div class="rd-card-desc">Efficiently distilling Chain-of-Thought for interpretable log anomaly reasoning and detection.</div>
+    </div>
+  </a>
+  <a class="rd-card rd-c-cyan" href="https://arxiv.org/abs/2503.02104">
+    <div class="rd-cover"><span>Biomedical Foundation Model: A Survey</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">Survey · 2025 · co-first author</span>
+      <div class="rd-card-desc">A survey of foundation models in biomedicine.</div>
+    </div>
+  </a>
+  <a class="rd-card rd-c-pine" href="/publications/">
+    <div class="rd-cover"><span>Distance-AF</span></div>
+    <div class="rd-card-body">
+      <span class="rd-badge">Communications Biology · first author</span>
+      <div class="rd-card-desc">Predicting protein structure accuracy with distance-aware deep learning.</div>
+    </div>
+  </a>
+</div>
+
+<h2>Journey</h2>
+<div class="rd-timeline">
+  <div class="rd-tl-row"><div class="rd-tl-date">2026.11</div><div class="rd-tl-item"><b>Google</b> · Machine Learning Engineer</div></div>
+  <div class="rd-tl-row"><div class="rd-tl-date">2026.05</div><div class="rd-tl-item"><b>Purdue University</b> · Ph.D. in Computer Science</div></div>
+  <div class="rd-tl-row"><div class="rd-tl-date">2025</div><div class="rd-tl-item"><b>Samsung SDS America</b> · Research Intern, LLM Post-training</div></div>
+  <div class="rd-tl-row"><div class="rd-tl-date">2024</div><div class="rd-tl-item"><b>University of Washington</b> · Research Intern, Foundation Models</div></div>
+  <div class="rd-tl-row"><div class="rd-tl-date">2021</div><div class="rd-tl-item"><b>University of Chinese Academy of Sciences</b> · M.S. in Computer Science</div></div>
+  <div class="rd-tl-row"><div class="rd-tl-date">2018</div><div class="rd-tl-item"><b>Sichuan University</b> · B.S. in Computer Science</div></div>
+</div>
+
+<h2>News</h2>
+<div class="rd-news">
+  <div class="rd-news-card"><b>Nov 2026</b><br><span>I joined Google as a Machine Learning Engineer in the San Francisco Bay Area.</span></div>
+  <div class="rd-news-card"><b>Jun 2026</b><br><span>Our paper HiCFoundation is published in Nature Methods.</span></div>
+  <div class="rd-news-card"><b>May 2026</b><br><span>I received my PhD in Computer Science from Purdue University.</span></div>
+  <div class="rd-news-card"><b>Jan 2026</b><br><span>PoseX is accepted by ICLR 2026.</span></div>
+</div>
+<div class="rd-earlier">
+  <b>Earlier:</b> May 2025 PoseX posted on arXiv · Mar 2025 Biomedical Foundation Model survey on arXiv · Jan 2025 CryoNeRF on bioRxiv · Dec 2024 HiCFoundation on bioRxiv · Oct 2024 Clinical trial LLM on arXiv · Mar 2024 D.E. Shaw DESRES Doctoral Fellowship · Dec 2023 Distance-AF on bioRxiv
+</div>
+
+</div>

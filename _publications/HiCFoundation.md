@@ -1,9 +1,12 @@
 ---
-title: "A generalizable Hi-C foundation model for chromatin architecture, single-cell and multi-omics analysis across species"
+title: "A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species"
 collection: publications
 permalink: /publication/HiCFoundation
-date: 2024-12-20
-venue: 'BioRxiv'
-paperurl: 'https://www.biorxiv.org/content/10.1101/2024.12.16.628821v1.full'
-citation: 'Xiao Wang, Yuanyuan Zhang, Suhita Ray, Anupama Jha, Tangqi Fang, Shengqi Hang, Sergei Doulatov, William Stafford Noble, & Sheng Wang. A generalizable Hi-C foundation model for chromatin architecture, single-cell and multi-omics analysis across species. bioRxiv, 2024.'
+date: 2026-06-15
+venue: 'Nature Methods'
+paperurl: 'https://doi.org/10.1038/s41592-026-03097-8'
+citation: 'Wang, X., Zhang, Y., Ray, S., Jha, A., Fang, T., Hang, S., Doulatov, S., Noble, W. S., & Wang, S. (2026). A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species. Nature Methods, 23, 1334-1348.'
+authors: 'Xiao Wang*, <strong>Yuanyuan Zhang</strong>*, Suhita Ray, Anupama Jha, Tangqi Fang, Shengqi Hang, Sergei Doulatov, William Stafford Noble, Sheng Wang'
+badge: 'Nature Methods 2026'
+color: teal
 ---
