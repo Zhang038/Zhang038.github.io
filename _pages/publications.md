@@ -21,7 +21,7 @@ author_profile: false
     <div class="rd-card-body">
       <span class="rd-badge">{{ post.badge | default: post.venue }}</span>
       {% if post.authors %}<div class="rd-card-authors">{{ post.authors }}</div>{% endif %}
-      <div class="rd-card-desc">{{ post.venue }}, {{ post.date | date: "%Y" }}</div>
+      <div class="rd-card-desc">{{ post.venue }}</div>
     </div>
   </a>
   {% endfor %}
